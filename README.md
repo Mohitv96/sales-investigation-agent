@@ -97,6 +97,10 @@ To run the tests, use `python run_tests.py`. This uses API credit.
 | `agent.py` | The agent |
 | `run_tests.py` | Tests the agent |
 
+## How it was built
+
+I built this with Claude's help for the code and test design.
+
 ## Data
 
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licensed CC BY-NC-SA 4.0. It has about 100,000 real, anonymised orders from 2016 to 2018. The data is not included here. This project used the copy at [dujiaying/olist](https://github.com/dujiaying/olist), which has 100,000 review rows, so other versions may give slightly different review numbers.
