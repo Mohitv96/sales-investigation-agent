@@ -1,0 +1,6 @@
+anthropic
+psycopg[binary]
+pandas
+numpy
+python-dotenv
+sentence-transformers

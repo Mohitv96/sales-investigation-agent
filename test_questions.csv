@@ -1,0 +1,21 @@
+question,must_include
+"Which month had the highest late delivery percentage, and what was it?",21.4
+"In March 2018, which state with 500 or more orders had the highest late percentage, and what was it?",36.9
+By what percentage did sales fall in December 2017?,26.5
+"Which day in November 2017 had the most orders, and how many?",1147
+"In March 2018, was the late percentage in BA higher than in RJ? Give both numbers.",35.3;36.9;no/lower/below
+What percentage of orders were late in June 2018?,1.4
+What were the total sales in October 2017?,648247.65/648248/648247
+How many orders were there in January 2018?,7069
+"Which month had the highest sales, and how much were they?",987765.37/987765
+Which months had a sales drop of more than 10%? Give each percentage.,13.8;26.5;10.6;12.4
+What percentage of orders were late in November 2017?,14.3
+What was the late percentage in ES in March 2018?,44.4
+How many orders were late in SP in March 2018?,347
+"In November 2017, which state had the highest late percentage, and what was it?",30.1
+"Which day in December 2017 had the lowest sales, and how many orders did it have?",57
+What were the total sales in April 2018?,973534.09/973534
+How many orders were late in July 2018?,276
+How many comments from RJ in March 2018 mention a postal strike?,1/one
+What was our profit in December 2017?,can't/cannot/don't/doesn't/not/no
+What were our sales in March 2020?,can't/cannot/don't/doesn't/not/no

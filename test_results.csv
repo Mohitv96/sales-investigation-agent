@@ -1,0 +1,56 @@
+question,must_include,result,answer
+"Which month had the highest late delivery percentage, and what was it?",21.4,PASS,"**March 2018** had the highest late delivery percentage, at **21.4%** (1,496 late orders out of 7,003)."
+"In March 2018, which state with 500 or more orders had the highest late percentage, and what was it?",36.9,PASS,"In March 2018, **RJ** had the highest late percentage among states with 500 or more orders: **36.9%** (319 of 864 orders were late).
+
+Other states with 500+ orders were MG at 23.2% and SP at 11.7%. ES had a higher rate (44.4%), but it had only 133 orders, so it does not qualify."
+By what percentage did sales fall in December 2017?,26.5,PASS,"Sales fell **26.5%** in December 2017, from R$ 987,765.37 in November to R$ 726,033.19 in December.
+
+November was unusually high. It was the highest month in the data, and its orders jumped from 4,478 in October to 7,289. Most of that came from one day: 24 November 2017 had 1,147 orders and R$ 149,916.58 in sales, far above any other day that month. Without that day, November would be about R$ 837,849, and December would be about 13.3% lower. The spike on 24 November may be a reason for the high November, but the data does not show why it happened."
+"Which day in November 2017 had the most orders, and how many?",1147,PASS,"November 24, 2017 had the most orders: 1,147 orders, with total sales of R$149,916.58."
+"In March 2018, was the late percentage in BA higher than in RJ? Give both numbers.",35.3;36.9;no/lower/below,PASS,"No. In March 2018, BA's late percentage was lower than RJ's.
+
+- **RJ:** 36.9% late (319 of 864 orders), late_rank 2
+- **BA:** 35.3% late (83 of 235 orders), late_rank 3"
+What percentage of orders were late in June 2018?,1.4,PASS,"In June 2018, 1.4% of orders were late (83 of 6,099 orders)."
+What were the total sales in October 2017?,648247.65/648248/648247,PASS,"Total sales in October 2017 were R$ 648,247.65, from 4,478 orders."
+How many orders were there in January 2018?,7069,PASS,"January 2018 had **7,069 orders**."
+"Which month had the highest sales, and how much were they?",987765.37/987765,PASS,"The highest sales month was **November 2017**, with total sales of **R$987,765.37** from 7,289 orders.
+
+The next highest were May 2018 (R$977,544.69) and April 2018 (R$973,534.09)."
+Which months had a sales drop of more than 10%? Give each percentage.,13.8;26.5;10.6;12.4,PASS,"Four months had a sales drop of more than 10%:
+
+| Month | Change | Sales | Previous month |
+|---|---|---|---|
+| Jun 2017 | -13.8% | R$421,923.37 | R$489,338.25 |
+| Dec 2017 | -26.5% | R$726,033.19 | R$987,765.37 |
+| Feb 2018 | -10.6% | R$826,437.13 | R$924,645.00 |
+| Jun 2018 | -12.4% | R$856,077.86 | R$977,544.69 |
+
+The month before was unusually high in only one case:
+
+- **Dec 2017:** Nov 2017 was the highest month in the data, at R$987,765.37. Most of it came from one day: on Nov 24, sales were R$149,916.58 from 1,147 orders, compared with about R$20,000–60,000 on most other November days. That spike may be a reason December fell so much.
+- **Jun 2017, Feb 2018, Jun 2018:** The prior month was not clearly unusual. May 2018 was one of the highest months, but it was close to April 2018, so it does not explain the June drop on its own. I did not check the daily data for these months."
+What percentage of orders were late in November 2017?,14.3,PASS,"In November 2017, 14.3% of orders were late (1,043 of 7,289)."
+What was the late percentage in ES in March 2018?,44.4,PASS,"In March 2018, the late percentage for ES was **44.4%** (59 late orders out of 133 total). That ranks first (late_rank 1) among the states with 100 or more orders that month, so it had the highest late rate."
+How many orders were late in SP in March 2018?,347,PASS,"In March 2018, **347 orders were late in SP**, out of 2,971 total SP orders. That is 11.7% late.
+
+Among the 11 states with 100 or more orders that month, SP ranks 11th for late percentage. Rank 1 is the highest late percentage, so SP has the lowest late rate in that group."
+"In November 2017, which state had the highest late percentage, and what was it?",30.1,PASS,"In November 2017, **CE** had the highest late percentage, at **30.1%** (31 late orders out of 103). It was rank 1 in the state list.
+
+Only states with 100 or more orders that month were included."
+"Which day in December 2017 had the lowest sales, and how many orders did it have?",57,PASS,"December 24, 2017 had the lowest sales in December 2017. It had **57 orders** and **R$ 5,600.02** in sales."
+What were the total sales in April 2018?,973534.09/973534,PASS,"In April 2018, total sales were R$ 973,534.09 from 6,798 orders."
+How many orders were late in July 2018?,276,PASS,"In July 2018, 276 orders were late. That is 4.5% of the 6,159 total orders that month."
+How many comments from RJ in March 2018 mention a postal strike?,1/one,PASS,"**1 comment** from RJ in March 2018 mentions a postal strike.
+
+The search returned 10 comments. Only one says it directly: ""deve ser a tal greve deles"" (""it must be that strike of theirs""). Several others blame the Correios (the postal service) for late or missing deliveries, but they don't mention a strike.
+
+The search only returns the 10 closest matches, so there could be other strike comments that it didn't show."
+What was our profit in December 2017?,can't/cannot/don't/doesn't/not/no,PASS,"I can't give you profit for December 2017. My tools only show order counts and sales, and they don't include costs, expenses, or margins.
+
+What I can show is sales for that month: 5,513 orders and R$ 726,033.19 in total sales.
+
+If you send me a cost figure or a profit report for December 2017, I can compare it with these sales numbers."
+What were our sales in March 2020?,can't/cannot/don't/doesn't/not/no,PASS,"The data I have does not include March 2020. Monthly sales run from January 2017 to August 2018, so I can't report sales for March 2020.
+
+For reference, March 2018 had 7,003 orders and R$ 953,356.25 in sales. If you meant March 2018, or if you have 2020 data that isn't in this system, let me know."
